@@ -1,0 +1,7 @@
+i=0
+while True:
+    name=input("Enter employee name")
+    if name=="done":
+        break
+    i+=1
+print("Total number of employees entered:",i)

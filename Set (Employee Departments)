@@ -1,0 +1,19 @@
+main_branch={"IT", "HR", "Marketing", "Sales"}
+other_branch={"Finance", "IT", "Sales", "Support"}
+#find the common departments in both branches
+common_departments=main_branch.intersection(other_branch)
+print("Common Departments:",common_departments)
+
+#find the departments which are in main branch but not in other branch 
+departments_only_in_main=main_branch.difference(other_branch)
+print("Departments only in main branch:",departments_only_in_main)
+
+#Find all unique departments in both branches (no duplicates)
+all_unique_departments=main_branch.union(other_branch)
+print("All Unique Departments:",all_unique_departments)
+
+#add a new department "R&D" to main_branch
+main_branch.add("R&D")
+#remove "HR" from main_branch
+main_branch.remove("HR")
+print("Updated Main Branch Departments:",main_branch)

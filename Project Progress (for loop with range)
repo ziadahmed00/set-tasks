@@ -1,0 +1,5 @@
+i=0
+print("Project Progress:")
+for i in range(0,101,20):
+    print(f"Progress: {i}%")
+print("Project Completed!")

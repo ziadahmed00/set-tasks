@@ -1,0 +1,7 @@
+salaries=[5000,6000,7000,8000,10000]
+#increase all salaries by 7%
+for i,salaries in enumerate(salaries):
+   new_salaries=[salaries*1.07]
+   for item in new_salaries:
+         print("Updated salary of employee",i+1,"is",item)
+       
